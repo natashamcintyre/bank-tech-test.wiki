@@ -1,13 +1,17 @@
 ## My Approach ##
 ### User Story broken down:
-Client has an account: *my_account = Account.new*
+* Client has an account: 
+```my_account = Account.new```
 
-Client can make deposits: *my_account.deposit(amount, date (optional) )*\
-amount and date (IRL this date would be today but for this it needs setting):
+* Client can make deposits: 
+```my_account.deposit(amount, date (_optional_))```
+_In real life this date would be today but for this particular problem we need to be able to set it_
 
-Client can make withdrawals: *my_account.withdraw(amount, date (optional) )*
+Client can make withdrawals:
+```my_account.withdraw(amount, date (optional))```
 
-Client can print statement: *my_account.print_statement*\
+Client can print statement: 
+```my_account.print_statement```
 no limit on dates needed for the requirements
 
 Account is responsible for keeping track of account activity and balance.

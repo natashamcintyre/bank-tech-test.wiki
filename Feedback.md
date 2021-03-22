@@ -1,20 +1,25 @@
-## Feedback from first submission
+## Feedback from first submission.
+_At the time of submission, my README included "My approach to the problem"._
 
 Hi Natasha, thanks for submitting your Bank tech test!
 This was a really good solution to the challenge! You’ve demonstrated a solid understanding of object oriented design as well as mocking. You’ve also shown that you think about trade-offs when structuring your code. Here’s my detailed feedback:
+
 **Documentation**
 - Nice README! It’s really useful to see the thought process you went through when making coding decisions.
 - The comments explaining what each of your classes do are helpful and often part of company coding style guidelines -- well done!
+
 **Object-oriented design**
 - You’ve nicely separated the concerns of printing statements, keeping a transaction history and managing deposits and withdrawals from each other.
 - Your code is also well encapsulated -- things that need to be private are.
-- You’ve opted to have the user specify the transaction dates. Arguably this is a bit dangerous -- what if they doctor it? *I had considered this but incorrectly concluded that this was beyond the spec of the task (without writing that in my readme!). Now updated so that it is an optional argument should it need amending for any particular reason - this may still be a security issue (depending on how client intends to use app) and may need to be removed*
+- You’ve opted to have the user specify the transaction dates. Arguably this is a bit dangerous -- what if they doctor it? <span style="color: blue;">*I had considered this but incorrectly concluded that this was beyond the spec of the task (without writing that in my readme!). Now updated so that it is an optional argument should it need amending for any particular reason - this may still be a security issue (depending on how client intends to use app) and may need to be removed*</span>
+
 **Testing**
 - Good job on getting 100% coverage and you’ve shown good use of mocking to isolate your unit tests!
 - Consider testing some edge cases -- what if the balance becomes negative? Or what if someone deposits an amount with decimal numbers? *I misunderstood the aim of the task and was trying to duplicate the exact input as shown in the spec. Now implemented both decimals and negatives in tests*
 - You’re missing a feature test that shows that all of your classes work together *I think this is now implemented although I would like to clarify structure of this with coach* *done:)*
 - One could argue that by directly inspecting Account.transactions in your test, you’re testing state rather than behaviour. *I now have a question about this. If I remove these two tests, I still get 100% coverage, presumably because they are tested within the print_statement and feature tests? Does this imply these could/should be private methods? But they need to be called from outside class so can't be private. This is actually also happening if I remove the #deposit? test from transaction_spec. I am clearly testing this twice too, but where, and what is the right approach to testing here?*\
 *Conclusion - 100% coverage should be for unit tests. Feature testing comes afterwards to check all classes are working together appropriately. Remember that SimpleCov isn't necessarily smart and 100% isn't everything - make sure the testing is meaningful and covers edge cases*
+
 **Minor:**
 - You could use symbols instead of strings for Transaction.type *done*
 - You could make your life a little easier in prepare_transaction_row by formatting numbers using format strings. Right now your solution only works for whole integer amounts. *done*
@@ -33,6 +38,6 @@ The only blocker is the missing feature test. All other comments are nice to hav
 ----------
 NEXT STEPS
 
-I am now looking into refactoring the Statement class as the way it processes the strings feels convoluted. My current thoughts are extracting the decision of whether the transaction is credit or debit to be the responsibility of the transaction class (perhaps it returns its details as a hash) which the Statement class can then format and 'stringify' (a technical term don't you know). Let's see if it works.
+I am now looking into refactoring the Statement class as the way it processes the strings feels convoluted. My current thoughts are extracting the decision of whether the transaction is credit or debit to be the responsibility of the transaction class (perhaps it returns its details as a hash) which the Statement class can then format and 'stringify'. Let's see if it works.
 
 [Tech tests source](https://github.com/makersacademy/course/tree/master/individual_challenges)

@@ -1,5 +1,5 @@
 ## Feedback from first submission.
-_At the time of submission, my README included "My approach to the problem"._
+_At the time of submission, my README included ["My approach to the problem"](https://github.com/natashamcintyre/bank-tech-test/wiki/My-approach-to-the-problem)._
 
 Hi Natasha, thanks for submitting your Bank tech test!
 This was a really good solution to the challenge! You’ve demonstrated a solid understanding of object oriented design as well as mocking. You’ve also shown that you think about trade-offs when structuring your code. Here’s my detailed feedback:

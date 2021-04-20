@@ -46,4 +46,7 @@ NEXT STEPS
 
 I am now looking into refactoring the Statement class as the way it processes the strings feels convoluted. My current thoughts are extracting the decision of whether the transaction is credit or debit to be the responsibility of the transaction class (perhaps it returns its details as a hash) which the Statement class can then format and 'stringify'. Let's see if it works.
 
+--------
+FOOTNOTE
+
 <sup>1</sup>_At the time of submission, my README included ["My approach to the problem"](https://github.com/natashamcintyre/bank-tech-test/wiki/My-approach-to-the-problem)._
